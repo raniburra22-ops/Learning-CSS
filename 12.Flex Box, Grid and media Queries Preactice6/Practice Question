@@ -1,0 +1,7 @@
+-> 1. Create the same nav bar created in the last practice set but do the spacing using Flexbox.
+-> 2. Use Flexbox to centre an image inside a div.
+-> 3. Create a div, with three boxes where two boxes have fixed size, but the third box grows and shrinks with container size.
+-> 4. Create a div of 50px by 50px with color green. It should respond to following conditions:
+* Keep color green under 300px of view port size
+* Change color to red from 300px to 400px 
+* Change color to blue after 400px.
